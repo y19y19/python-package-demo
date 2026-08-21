@@ -1,4 +1,5 @@
 """Text summarization using a Hugging Face pipeline."""
+
 from functools import lru_cache
 from transformers import pipeline, Pipeline
 
@@ -36,5 +37,7 @@ def summarize(text: str, max_length: int = 130, min_length: int = 30) -> str:
         raise ValueError("text must be at least ~10 words to summarize")
 
     summarizer = get_pipeline()
-    result = summarizer(text, max_length=max_length, min_length=min_length, do_sample=False)
+    result = summarizer(
+        text, max_length=max_length, min_length=min_length, do_sample=False
+    )
     return result[0]["summary_text"]

@@ -1,3 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+
+# pytest / coverage artifacts
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Packaging build artifacts
+*.egg-info/
+build/
+dist/
+
+# Editor/OS cruft
+**/.DS_Store
+.vscode/
+
 # Byte-compiled / cache
 **/__pycache__/
 **/*.py[cod]
@@ -10,13 +29,6 @@
 # Sphinx build output
 docs/build/
 
-# Virtual environments
-venv/
-.env/
-.envs/
-*.venv/
-
 # IDE/editor files
 .idea/
-.vscode/
 **/*.swp
