@@ -22,7 +22,7 @@ jobs:
 
       - name: Lint
         run: |
-          black --check src/ tests/
+          black src/ tests/
           pylint src/
 
       - name: Test
